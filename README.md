@@ -3,22 +3,20 @@
 ---
 
 <p align="center">
-  <b>Cybersecurity Specialist · SOC, Penetration Testing & AI Infrastructure</b> · Kazakhstan 🇰🇿<br/>
-  Detection engineering, offensive security, and securing self-hosted AI / LLM platforms.
+  <b>Network Engineer & Cybersecurity Specialist · SOC, Penetration Testing & AI Infrastructure</b> · Kazakhstan 🇰🇿<br/>
+  Designing and securing networks, detection engineering, offensive security, and self-hosted AI / LLM platforms.
 </p>
 
 <p align="center">
   <a href="mailto:kazhymukamboris@gmail.com"><img src="https://img.shields.io/badge/kazhymukamboris@gmail.com-mail-1f6feb?style=flat-square&logo=gmail&logoColor=white&labelColor=555" alt="Email"/></a>
   <a href="https://t.me/certypa"><img src="https://img.shields.io/badge/Telegram-@certypa-2CA5E0?style=flat-square&logo=telegram&logoColor=white&labelColor=555" alt="Telegram"/></a>
-  <a href="https://github.com/kazhymukanboris-dev"><img src="https://img.shields.io/badge/GitHub-kazhymukanboris--dev-181717?style=flat-square&logo=github&logoColor=white&labelColor=555" alt="GitHub"/></a>
-  <img src="https://komarev.com/ghpvc/?username=kazhymukanboris-dev&label=Profile%20views&color=8a2be2&style=flat-square" alt="Profile views"/>
-  <a href="https://github.com/kazhymukanboris-dev?tab=followers"><img src="https://img.shields.io/github/followers/kazhymukanboris-dev?label=Followers&style=flat-square&logo=github&color=333" alt="Followers"/></a>
 </p>
 
 ---
 
 ## About
 
+- 🌐 **Network Engineering:** designing, configuring and troubleshooting enterprise networks on **Cisco** and **MikroTik**: VLANs, STP, inter-VLAN routing, OSPF / EIGRP / BGP, NAT, DHCP / DNS, ACLs, site-to-site and remote-access VPN (IPsec, WireGuard, OpenVPN), firewalls (pfSense / OPNsense), segmentation and network monitoring.
 - 🛡️ **Cybersecurity Specialist** focused on blue team and red team work: monitoring, incident response, hardening of Linux / Windows / Kubernetes, and finding the holes before someone else does.
 - 🚨 **SOC & Threat Hunting:** log collection and normalization, correlation rules (**Sigma**) mapped to **MITRE ATT&CK**, IOC management in **MISP**, OSINT enrichment, triage playbooks and hypothesis-driven hunting.
 - 🗡️ **Penetration Testing:** web, API, internal network and **Active Directory** assessments, from recon to a report with clear remediation steps (OWASP WSTG, PTES).
@@ -46,6 +44,14 @@
   <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite"/>
   <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux"/>
 </p>
+
+### Network Engineering
+
+**Routing & switching:** Cisco IOS · MikroTik RouterOS · VLAN / 802.1Q · STP / RSTP · EtherChannel · OSPF · EIGRP · BGP · HSRP
+
+**Services & security:** NAT / PAT · DHCP · DNS · ACLs · port security · 802.1X · IPsec · WireGuard · OpenVPN · pfSense / OPNsense
+
+**Tools:** Cisco Packet Tracer · GNS3 · EVE-NG · Wireshark · Nmap · SNMP · NetFlow · Zabbix
 
 ### Languages
 
