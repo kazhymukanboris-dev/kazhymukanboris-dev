@@ -137,15 +137,15 @@ Kali Linux · Parrot OS · Linux · Git · Docker · PostgreSQL · Jupyter · Bl
 
 | Certification | Issuer |
 |---|---|
-| 🛡️ **CCST Cybersecurity** (Cisco Certified Support Technician) | Cisco · Certiport |
-| 🛡️ **IT Specialist – Cybersecurity** | Certiport · Pearson |
-| 🗡️ **Ethical Hacker** | Cisco Networking Academy |
-| 🌐 **Network Security** | Cisco Networking Academy |
-| 🚨 **CyberOps Associate** | Cisco Networking Academy |
-| 🔐 **Cybersecurity Essentials** | Cisco Networking Academy |
-| 🐧 **Linux Essentials** | Cisco Networking Academy |
-| 🔎 **OSINT** | Udemy |
-| 🚩 **Intro to Cyber Security** | TryHackMe |
+| <img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="16" height="16" alt="cisco"/> **CCST Cybersecurity** (Cisco Certified Support Technician) | Cisco · Certiport |
+| <img src="https://cdn.simpleicons.org/pearson/0B7AC9" width="16" height="16" alt="pearson"/> **IT Specialist – Cybersecurity** | Certiport · Pearson |
+| <img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="16" height="16" alt="cisco"/> **Ethical Hacker** | Cisco Networking Academy |
+| <img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="16" height="16" alt="cisco"/> **Network Security** | Cisco Networking Academy |
+| <img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="16" height="16" alt="cisco"/> **CyberOps Associate** | Cisco Networking Academy |
+| <img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="16" height="16" alt="cisco"/> **Cybersecurity Essentials** | Cisco Networking Academy |
+| <img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="16" height="16" alt="cisco"/> **Linux Essentials** | Cisco Networking Academy |
+| <img src="https://cdn.simpleicons.org/udemy/A435F0" width="16" height="16" alt="udemy"/> **OSINT** | Udemy |
+| <img src="https://cdn.simpleicons.org/tryhackme/E54B4B" width="16" height="16" alt="tryhackme"/> **Intro to Cyber Security** | TryHackMe |
 
 ---
 
