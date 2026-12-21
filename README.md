@@ -3,8 +3,8 @@
 ---
 
 <p align="center">
-  <b>Cybersecurity Specialist & Network Engineer · SOC, Penetration Testing & AI Infrastructure</b> · Kazakhstan 🇰🇿<br/>
-  Securing and designing networks, detection engineering, offensive security, and self-hosted AI / LLM platforms.
+  <b>Cybersecurity Specialist & Network Engineer · SOC, Penetration Testing, AI Infrastructure & Telegram Tooling</b> · Kazakhstan 🇰🇿<br/>
+  Securing and designing networks, detection engineering, offensive security, self-hosted AI / LLM platforms and Telegram bots & tooling.
 </p>
 
 <p align="center">
