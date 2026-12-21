@@ -55,7 +55,7 @@
 
 ### Languages
 
-`Python` · `C++` · `C` · `Bash` · `PowerShell` · `Go` · `SQL` · `KQL` · `Swift` · `HTML` · `CSS`
+`Python` · `C++` · `C` · `Bash` · `PowerShell` · `Go` · `SQL` · `KQL` · `Swift` · `HTML/CSS`
 
 ### SOC & Detection
 
