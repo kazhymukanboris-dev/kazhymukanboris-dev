@@ -3,8 +3,8 @@
 ---
 
 <p align="center">
-  <b>Network Engineer & Cybersecurity Specialist · SOC, Penetration Testing & AI Infrastructure</b> · Kazakhstan 🇰🇿<br/>
-  Designing and securing networks, detection engineering, offensive security, and self-hosted AI / LLM platforms.
+  <b>Cybersecurity Specialist & Network Engineer · SOC, Penetration Testing & AI Infrastructure</b> · Kazakhstan 🇰🇿<br/>
+  Securing and designing networks, detection engineering, offensive security, and self-hosted AI / LLM platforms.
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 ## 💻 My stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kali,py,cpp,c,bash,powershell,go,linux,ubuntu,windows&perline=10" alt="Languages & OS"/><br/>
+  <img src="https://skillicons.dev/icons?i=kali,py,cpp,c,html,css,bash,powershell,go,linux,ubuntu,windows&perline=12" alt="Languages & OS"/><br/>
   <img src="https://skillicons.dev/icons?i=docker,kubernetes,postgres,redis,elasticsearch,grafana,prometheus,nginx,cloudflare,aws&perline=10" alt="Infra & data"/><br/>
   <img src="https://skillicons.dev/icons?i=terraform,ansible,pytorch,sklearn,blender,git,github,githubactions,vim,vscode&perline=10" alt="AI & tooling"/>
 </p>
@@ -55,7 +55,7 @@
 
 ### Languages
 
-`Python` · `C++` · `C` · `Bash` · `PowerShell` · `Go` · `SQL` · `KQL` · `Swift` · `HTML / CSS`
+`Python` · `C++` · `C` · `Bash` · `PowerShell` · `Go` · `SQL` · `KQL` · `Swift` · `HTML` · `CSS`
 
 ### SOC & Detection
 
