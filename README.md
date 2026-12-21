@@ -23,6 +23,7 @@
 - 🚨 **SOC & Threat Hunting:** log collection and normalization, correlation rules (**Sigma**) mapped to **MITRE ATT&CK**, IOC management in **MISP**, OSINT enrichment, triage playbooks and hypothesis-driven hunting.
 - 🗡️ **Penetration Testing:** web, API, internal network and **Active Directory** assessments, from recon to a report with clear remediation steps (OWASP WSTG, PTES).
 - 🧠 **AI Infrastructure & AI Security:** deploying and securing self-hosted LLMs (vLLM / Ollama behind an OpenAI-compatible gateway) on GPU nodes: isolation, authZ, audit, prompt-injection and data-leak testing per **OWASP Top 10 for LLM** and **MITRE ATLAS**. Using ML for intrusion detection and LLMs for alert triage.
+- 🎓 **Astana IT University** · Cisco Networking Academy · certified **CCST Cybersecurity**, **Cisco Ethical Hacker**, **CyberOps Associate**.
 - ⚙️ Automating what repeats: Python / Bash tooling for detection-as-code, IOC enrichment and CI security gates.
 
 ---
@@ -114,6 +115,31 @@ Kali Linux · Parrot OS · Linux · Git · Docker · PostgreSQL · Jupyter · Bl
 | [**threat-hunting-project1**](https://github.com/Alizhan1212/threat-hunting-project1) | MISP · Sigma · Sysmon | Threat hunting practice: CTI basics, OSINT with Shodan & VirusTotal, log-source mapping, IOC loading into MISP, log normalization and noise filtering. *(team project)* |
 | [**jady**](https://github.com/kazhymukanboris-dev/jady) | Swift · SwiftUI | Flashcards app with spaced repetition. |
 | [**jarykmap**](https://github.com/kazhymukanboris-dev/jarykmap) | HTML | JarykMap web project. |
+
+---
+
+## 🏆 Certifications
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Cisco-CCST_Cybersecurity-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="CCST Cybersecurity"/>
+  <img src="https://img.shields.io/badge/Cisco-Ethical_Hacker-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Ethical Hacker"/>
+  <img src="https://img.shields.io/badge/Cisco-CyberOps_Associate-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="CyberOps Associate"/>
+  <img src="https://img.shields.io/badge/Cisco-Network_Security-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Network Security"/>
+  <img src="https://img.shields.io/badge/Pearson-IT_Specialist_Cybersecurity-0B4F8A?style=for-the-badge&logo=pearson&logoColor=white" alt="IT Specialist Cybersecurity"/>
+  <img src="https://img.shields.io/badge/TryHackMe-Intro_to_Cyber_Security-C11111?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"/>
+</p>
+
+| Certification | Issuer | Year |
+|---|---|:---:|
+| 🛡️ **CCST Cybersecurity** (Cisco Certified Support Technician) | Cisco · Certiport | 2026 |
+| 🛡️ **IT Specialist – Cybersecurity** | Certiport · Pearson | |
+| 🗡️ **Ethical Hacker** | Cisco Networking Academy | 2026 |
+| 🌐 **Network Security** | Cisco Networking Academy | 2026 |
+| 🚨 **CyberOps Associate** | Cisco Networking Academy | |
+| 🔐 **Cybersecurity Essentials** | Cisco Networking Academy | |
+| 🐧 **Linux Essentials** | Cisco Networking Academy | |
+| 🔎 **OSINT** | Udemy | |
+| 🚩 **Intro to Cyber Security** | TryHackMe | |
 
 ---
 
