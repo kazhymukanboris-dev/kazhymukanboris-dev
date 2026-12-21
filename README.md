@@ -8,6 +8,8 @@
 </p>
 
 <p align="center">
+  <a href="mailto:kazhymukamboris@gmail.com"><img src="https://img.shields.io/badge/kazhymukamboris@gmail.com-mail-1f6feb?style=flat-square&logo=gmail&logoColor=white&labelColor=555" alt="Email"/></a>
+  <a href="https://t.me/certypa"><img src="https://img.shields.io/badge/Telegram-@certypa-2CA5E0?style=flat-square&logo=telegram&logoColor=white&labelColor=555" alt="Telegram"/></a>
   <a href="https://github.com/kazhymukanboris-dev"><img src="https://img.shields.io/badge/GitHub-kazhymukanboris--dev-181717?style=flat-square&logo=github&logoColor=white&labelColor=555" alt="GitHub"/></a>
   <img src="https://komarev.com/ghpvc/?username=kazhymukanboris-dev&label=Profile%20views&color=8a2be2&style=flat-square" alt="Profile views"/>
   <a href="https://github.com/kazhymukanboris-dev?tab=followers"><img src="https://img.shields.io/github/followers/kazhymukanboris-dev?label=Followers&style=flat-square&logo=github&color=333" alt="Followers"/></a>
