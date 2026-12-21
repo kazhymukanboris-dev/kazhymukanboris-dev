@@ -3,7 +3,7 @@
 ---
 
 <p align="center">
-  <b>Cybersecurity Specialist & Network Engineer · SOC, Penetration Testing, AI Infrastructure & Telegram Tooling</b> · Astana, Kazakhstan 🇰🇿<br/>
+  <b>Cybersecurity Specialist · Network Engineer · SOC · Penetration Testing · AI Infrastructure · Telegram Tooling</b> · Astana, Kazakhstan 🇰🇿<br/>
   Securing and designing networks, detection engineering, offensive security, self-hosted AI / LLM platforms and Telegram bots & tooling.
 </p>
 
