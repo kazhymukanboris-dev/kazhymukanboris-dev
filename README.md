@@ -145,7 +145,7 @@ Kali Linux · Parrot OS · Linux · Git · Docker · PostgreSQL · Jupyter · Bl
 
 ## 🌐 Spoken languages
 
-🇰🇿 Kazakh · 🇷🇺 Russian · 🇬🇧 English
+🇰🇿 Kazakh — native | 🇷🇺 Russian — fluent | 🇬🇧 English — B2 | 🇹🇷 Turkish — A2
 
 ---
 
