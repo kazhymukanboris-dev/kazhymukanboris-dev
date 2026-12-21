@@ -1,0 +1,124 @@
+<h1 align="center">Hi, I'm Kazhymukan 👋</h1>
+
+---
+
+<p align="center">
+  <b>Cybersecurity Specialist · SOC, Penetration Testing & AI Infrastructure</b> · Kazakhstan 🇰🇿<br/>
+  Detection engineering, offensive security, and securing self-hosted AI / LLM platforms.
+</p>
+
+<p align="center">
+  <a href="https://github.com/kazhymukanboris-dev"><img src="https://img.shields.io/badge/GitHub-kazhymukanboris--dev-181717?style=flat-square&logo=github&logoColor=white&labelColor=555" alt="GitHub"/></a>
+  <img src="https://komarev.com/ghpvc/?username=kazhymukanboris-dev&label=Profile%20views&color=8a2be2&style=flat-square" alt="Profile views"/>
+  <a href="https://github.com/kazhymukanboris-dev?tab=followers"><img src="https://img.shields.io/github/followers/kazhymukanboris-dev?label=Followers&style=flat-square&logo=github&color=333" alt="Followers"/></a>
+</p>
+
+---
+
+## About
+
+- 🛡️ **Cybersecurity Specialist** focused on blue team and red team work: monitoring, incident response, hardening of Linux / Windows / Kubernetes, and finding the holes before someone else does.
+- 🚨 **SOC & Threat Hunting:** log collection and normalization, correlation rules (**Sigma**) mapped to **MITRE ATT&CK**, IOC management in **MISP**, OSINT enrichment, triage playbooks and hypothesis-driven hunting.
+- 🗡️ **Penetration Testing:** web, API, internal network and **Active Directory** assessments, from recon to a report with clear remediation steps (OWASP WSTG, PTES).
+- 🧠 **AI Infrastructure & AI Security:** deploying and securing self-hosted LLMs (vLLM / Ollama behind an OpenAI-compatible gateway) on GPU nodes: isolation, authZ, audit, prompt-injection and data-leak testing per **OWASP Top 10 for LLM** and **MITRE ATLAS**. Using ML for intrusion detection and LLMs for alert triage.
+- ⚙️ Automating what repeats: Python / Bash tooling for detection-as-code, IOC enrichment and CI security gates.
+
+---
+
+## 💻 My stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=kali,py,cpp,c,bash,powershell,go,linux,ubuntu,windows&perline=10" alt="Languages & OS"/><br/>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,postgres,redis,elasticsearch,grafana,prometheus,nginx,cloudflare,aws&perline=10" alt="Infra & data"/><br/>
+  <img src="https://skillicons.dev/icons?i=terraform,ansible,pytorch,sklearn,blender,git,github,githubactions,vim,vscode&perline=10" alt="AI & tooling"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/>
+  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco"/>
+  <img src="https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white" alt="MikroTik"/>
+  <img src="https://img.shields.io/badge/pfSense-212121?style=for-the-badge&logo=pfsense&logoColor=white" alt="pfSense"/>
+  <img src="https://img.shields.io/badge/WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white" alt="WireGuard"/>
+  <img src="https://img.shields.io/badge/OpenVPN-EA7E20?style=for-the-badge&logo=openvpn&logoColor=white" alt="OpenVPN"/>
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite"/>
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux"/>
+</p>
+
+### Languages
+
+`Python` · `C++` · `C` · `Bash` · `PowerShell` · `Go` · `SQL` · `KQL` · `Swift` · `HTML / CSS`
+
+### SOC & Detection
+
+**SIEM / log pipeline:** Wazuh · Elastic Security · Splunk · Microsoft Sentinel · Graylog · OpenSearch
+
+**Log sources:** Sysmon · Windows Event Log · firewall logs · auditd · osquery · Zeek · Suricata
+
+**Detection-as-code:** Sigma · YARA · Suricata rules · MITRE ATT&CK mapping · Atomic Red Team
+
+**IR, SOAR & Threat Intel:** MISP · TheHive · Cortex · Shuffle · OpenCTI · VirusTotal · Shodan · AbuseIPDB
+
+**Forensics:** Volatility · Autopsy · Wireshark · CyberChef · Chainsaw / Hayabusa
+
+### Offensive Security / Pentest
+
+**Recon:** Nmap · Masscan · Amass · subfinder · httpx · Shodan
+
+**Web & API:** Burp Suite · OWASP ZAP · ffuf · Nuclei · sqlmap · Postman
+
+**Active Directory & internal:** BloodHound · NetExec · Impacket · Responder · Certipy · mimikatz
+
+**Exploitation:** Metasploit · Sliver · Ghidra · pwntools · Hashcat · John the Ripper · Hydra
+
+**Methodology:** OWASP WSTG / ASVS · PTES · CVSS
+
+### AI infrastructure & AI security
+
+**Serving:** vLLM · Ollama · llama.cpp · LiteLLM gateway · NVIDIA GPU Operator · CUDA
+
+**ML for security:** PyTorch · scikit-learn · pandas · NumPy · CIC-IDS2017 · anomaly detection
+
+**LLM security testing:** garak · PyRIT · promptfoo · LLM Guard · OWASP Top 10 for LLM · MITRE ATLAS
+
+**AI for the SOC:** LLM-assisted alert triage · RAG over threat intel (Qdrant / pgvector)
+
+### Cloud, Kubernetes & DevSecOps
+
+**Container & K8s security:** Trivy · Falco · Kyverno · kube-bench · Cosign / Sigstore
+
+**Cloud posture & IaC:** Prowler · Checkov · tfsec · Terraform · Ansible
+
+**CI/CD security gates:** GitHub Actions · GitLab CI · Semgrep · gitleaks · Bandit
+
+### Network & Identity
+
+OPNsense / pfSense · nftables · WireGuard · IPsec · VLAN segmentation · Nginx · Active Directory · Keycloak · HashiCorp Vault · PKI
+
+### Frameworks
+
+MITRE ATT&CK · MITRE D3FEND · Cyber Kill Chain · NIST CSF · ISO/IEC 27001 · CIS Benchmarks · Zero Trust
+
+### Tooling
+
+Kali Linux · Parrot OS · Linux · Git · Docker · PostgreSQL · Jupyter · Blender · VS Code · Vim
+
+---
+
+## 🚀 Featured projects
+
+| Repo | Stack | What it does |
+|:---:|:---:|---|
+| [**DLC-anomaly-hunters**](https://github.com/NurayNyssanbek/DLC-anomaly-hunters) | Python · PyTorch · scikit-learn | Deep-learning intrusion detection on **CIC-IDS2017** network flows: leakage-free data prep, baselines (LogReg, HistGradientBoosting), MLP classifier, PR-AUC and per-attack recall. *(team project)* |
+| [**threat-hunting-project1**](https://github.com/Alizhan1212/threat-hunting-project1) | MISP · Sigma · Sysmon | Threat hunting practice: CTI basics, OSINT with Shodan & VirusTotal, log-source mapping, IOC loading into MISP, log normalization and noise filtering. *(team project)* |
+| [**jady**](https://github.com/kazhymukanboris-dev/jady) | Swift · SwiftUI | Flashcards app with spaced repetition. |
+| [**jarykmap**](https://github.com/kazhymukanboris-dev/jarykmap) | HTML | JarykMap web project. |
+
+---
+
+## 🌐 Spoken languages
+
+🇰🇿 Kazakh · 🇷🇺 Russian · 🇬🇧 English
+
+---
+
+<p align="center"><i>Break it to understand it, detect it to defend it.</i></p>
