@@ -135,17 +135,17 @@ Kali Linux · Parrot OS · Linux · Git · Docker · PostgreSQL · Jupyter · Bl
   <img src="https://img.shields.io/badge/TryHackMe-Intro_to_Cyber_Security-C11111?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"/>
 </p>
 
-| Certification | Issuer | Year |
-|---|---|:---:|
-| 🛡️ **CCST Cybersecurity** (Cisco Certified Support Technician) | Cisco · Certiport | 2026 |
-| 🛡️ **IT Specialist – Cybersecurity** | Certiport · Pearson | |
-| 🗡️ **Ethical Hacker** | Cisco Networking Academy | 2026 |
-| 🌐 **Network Security** | Cisco Networking Academy | 2026 |
-| 🚨 **CyberOps Associate** | Cisco Networking Academy | |
-| 🔐 **Cybersecurity Essentials** | Cisco Networking Academy | |
-| 🐧 **Linux Essentials** | Cisco Networking Academy | |
-| 🔎 **OSINT** | Udemy | |
-| 🚩 **Intro to Cyber Security** | TryHackMe | |
+| Certification | Issuer |
+|---|---|
+| 🛡️ **CCST Cybersecurity** (Cisco Certified Support Technician) | Cisco · Certiport |
+| 🛡️ **IT Specialist – Cybersecurity** | Certiport · Pearson |
+| 🗡️ **Ethical Hacker** | Cisco Networking Academy |
+| 🌐 **Network Security** | Cisco Networking Academy |
+| 🚨 **CyberOps Associate** | Cisco Networking Academy |
+| 🔐 **Cybersecurity Essentials** | Cisco Networking Academy |
+| 🐧 **Linux Essentials** | Cisco Networking Academy |
+| 🔎 **OSINT** | Udemy |
+| 🚩 **Intro to Cyber Security** | TryHackMe |
 
 ---
 
